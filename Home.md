@@ -12,7 +12,7 @@ We're using this wiki to organize our work on Vadianische Sammlung 298.
 
 Key references to the text of VadSlg 298:
 
-- beginning of Olympic games:  folio 43 verso
+- beginning of Olympic games = folio 43 verso
 
 
 
