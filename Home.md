@@ -1,10 +1,8 @@
 Welcome to the vadslg298 wiki!
 
-We're using this wiki to organize our work on Vadianische Sammlung 298;  for 
+We're using this wiki to organize our work on Vadianische Sammlung 298.
 
 
-
-[1]: https://github.com/neelsmith/gen49
 
 
 ## Important references
@@ -15,3 +13,11 @@ We're using this wiki to organize our work on Vadianische Sammlung 298;  for
 Key references to the text of VadSlg 298:
 
 - beginning of Olympic games:  folio 43 verso
+
+
+
+
+
+[1]: https://github.com/neelsmith/gen49
+
+
