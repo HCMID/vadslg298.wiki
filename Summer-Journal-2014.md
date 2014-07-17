@@ -1,0 +1,9 @@
+##June 16, 2014
+
+- Cloned the repository into everyone's computer
+
+- Set up the GitHub page for VadSlg298 to allow for XML editing as well as Image Citations
+
+- Edited the bottom half of 43r, starting from the first Olympiad
+
+-Created a Image to Text to Artifact Citation for the edited materials
