@@ -1,5 +1,9 @@
 ##Daily Log of Activity, Most Recent Posts at Top##
 
+##June 17, 2014##
+
+- Edited 44v-45r and and 45v-46r 
+
 ##June 16, 2014
 
 - Cloned the repository into everyone's computer
