@@ -1,3 +1,5 @@
+##Daily Log of Activity, Most Recent Posts at Top##
+
 ##June 16, 2014
 
 - Cloned the repository into everyone's computer
