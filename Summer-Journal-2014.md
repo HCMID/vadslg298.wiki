@@ -6,4 +6,4 @@
 
 - Edited the bottom half of 43r, starting from the first Olympiad
 
--Created a Image to Text to Artifact Citation for the edited materials
+- Created a Image to Text to Artifact Citation for the edited materials
