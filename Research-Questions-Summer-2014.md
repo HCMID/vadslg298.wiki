@@ -1,1 +1,1 @@
-- What is the significance behind identical or nearly identical text that repeats in two different parts of the manuscript? (28_1, 16_4)
+- What is the significance behind identical or nearly identical text that repeats in two different parts of the manuscript? (Samo in 16_4, 28_1)
