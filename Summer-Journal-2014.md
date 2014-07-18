@@ -1,10 +1,14 @@
 ##Daily Log of Activity, Most Recent Posts at Top##
 
-##June 17, 2014##
+##July 18, 2014
+
+- Edited 46v-47r, 47v-48r, 48v-49r
+
+##July 17, 2014##
 
 - Edited 44v-45r and and 45v-46r 
 
-##June 16, 2014
+##July 16, 2014
 
 - Cloned the repository into everyone's computer
 
