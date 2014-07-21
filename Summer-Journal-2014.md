@@ -1,4 +1,8 @@
-##Daily Log of Activity, Most Recent Posts at Top##
+##Daily Log, Most Recent Posts at Top##
+
+##July 21, 2014
+
+- Edited 49v-50r, and almost all of 50v-51r
 
 ##July 18, 2014
 
