@@ -1,5 +1,9 @@
 ##Daily Log, Most Recent Posts at Top##
 
+##July 23, 2014
+
+- Edited 53v-54r, 54v, 55r
+
 ##July 22, 2014
 
 - Edited the rest of 50v-51r, 51v-52r, 52v-53r, and the beginning of 53v-54r
