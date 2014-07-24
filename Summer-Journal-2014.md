@@ -1,5 +1,15 @@
 ##Daily Log, Most Recent Posts at Top##
 
+##July 24, 2014
+
+- Edited 55v, 56r, 56v
+
+- Finished the Data inventory for bifolio images
+
+- Discussed TEI issues and resolved them within the XML text
+
+- Attended session to further our poster development
+
 ##July 23, 2014
 
 - Edited 53v-54r, 54v, 55r
