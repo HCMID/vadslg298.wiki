@@ -52,7 +52,7 @@ e.g. `<choice>``<abbr>`hr`</abbr>``<expan>`habetur `</expan>` `</choice>`
 
 - If an ethnic group is referred to, such as the Medes, use the element `<rs>` with the added attribute `type`=`"ethnic"` to edit the text. e.g. `<rs type="ethinc">` Medorum `</rs>`
 
-- If a personal is used in an adjectival form, e.g. *Christ*ian, *Socratic* thinker, *Arian* heresy, etc., then the nominal adjective is edited with the element `<rs>` with the attribute `type`=`person`
+- If a personal is used in an adjectival form, e.g. *Christian*, *Socratic* thinker, *Arian* heresy, etc., then the nominal adjective is edited with the element `<rs>` with the attribute `type`=`person`
 
 - If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
 E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</choice>``<placeName>` 
