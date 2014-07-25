@@ -54,7 +54,7 @@ e.g. `<choice>``<abbr>`hr`</abbr>``<expan>`habetur `</expan>` `</choice>`
 
 - If a personal is used in an adjectival form, e.g. *Christian*, *Socratic* thinker, *Arian* heresy, etc., then the nominal adjective is edited with the element `<rs>` with the attribute `type`=`person`
 
-- If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
+- If the name of a person, place, ethnic group, or nominal adjective is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
 E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</choice>``<placeName>` 
   - Often, personal name will have adjectival descriptors, e.g. Nabuchdonosor *secundus*, Arctinus *milesius*, etc. In this case, the adjectival descriptor is included within the `persName` element. If the adjectival descriptor is also a ethnic group, continue to use the element `rs` within the `persName` element.
 
@@ -80,8 +80,6 @@ E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>
 
 - If there is text in a cell with multiple regnal symbols to indicate the succession of multiple leaders in a short period of time, each regnal symbol should be interpreted as the beginning of a new paragraph.  Therefore, the `<p>``</p>` commands should be used under this circumstance. A new paragraph can also be created when there is not a new regnal symbol if there are two consecutive regnal texts in different colors in the same cell.
 
-- If the scribe seeks to indicate that text that is separated at a distance from a particular area of the page does belong in such a cell, a symbol may appear to the right side of the number that the text belongs with as well as in front of the text that matches with that number.  In many cases three dots may be used, but other symbols have been used as well. In such a case, correctly place the text next to the corresponding number in XML, and use `<note``</note>` to wrap around the text that is being moved.
-     - Note that sometimes the symbol may appear next to a number that the text does not correspond to in situations in which there is no number in the column that the text would go to.  For example, in the `CONSVLVM` column, there are no numbers used, only spatium and text cells.  While the symbol may be next to a number in the column on the left side of the `CONSVLVM`, it does not go in the spatium immediately to the right of that number, but in the column for the Roman consuls.  The text can be identified to belong in the proper column based on its color, as it should match the color of the numbers for that column.
 
 
 
