@@ -76,9 +76,9 @@ E.g. `<choice>``<sic>`Ateniensium`</sic>``<corr>`Atheniensium`</corr>``</choice>
 
 - If there is a line spacing between two parts of the text in the same cell, use `<p>``<p>` commands to wrap each of the separated sections into individual paragraphs
 
-- If the scribe uses a symbol in the text that looks similar to an '=' symbol (it often appears at the beginning of sentences), regardless if there is spacing between the sentences or not, interpret the symbol as meaning that the author recognizes that the succeeding text is a separate thought but part of the same cell.  In such a case, once again use the `<p>``</p>` commands to wrap each of the individual texts within that one cell into separate paragraphs.
+- The scribe uses the 'Ȼ' symbol at the beginning of sentences to denote a new in the table and it should be recorded as such. When two Ȼ's appear within the same block of text, the scribe is trying to denote to separate two different thoughts. Accordingly, the two or more distinct sentences marked off by Ȼ's should be  wrapped with a `<p>` element.
 
-- If there is text in a cell with multiple regnal symbols to indicate the succession of multiple leaders in a short period of time, each regnal symbol should be interpreted as the beginning of a new paragraph.  Therefore, the `<p>``</p>` commands should be used under this circumstance. A new paragraph can also be created when there is not a new regnal symbol if there are two consecutive regnal texts in different colors in the same cell.
+
 
 
 
