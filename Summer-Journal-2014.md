@@ -1,5 +1,13 @@
 ##Daily Log, Most Recent Posts at Top##
 
+##July 25, 2014
+
+- Edited 57r and 57v, thus completing the main text editing for the Summer 2014 term of the VadSlg2989
+
+- Worked to clear up some issues in the gen49 and vdslg398 issue tracker
+
+- Edited the vadslg298 wiki
+
 ##July 24, 2014
 
 - Edited 55v, 56r, 56v
