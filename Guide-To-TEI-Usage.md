@@ -18,7 +18,7 @@ Tables generally begin with a special row giving header labels for the table.  T
 
 When labeling multiple header rows within the same division and table, label each as `header_1`, `header_2`, etc.
 
-Every cell in the header role should a `role` attribute.  Values should be one of `olympiad`, `abraham`, `filum`, `annimundi`,  or `spatium`.  Cells that have role `filum` should also have an `@n` attribute identifying which filum appears in that column.  Use only values from [the list on this page](https://github.com/HCMID/gen49/wiki/Filum-identifiers).
+Every cell in the header role should a `role` attribute.  Values should be one of `olympiad`, `abraham`, `filum`, `annimundi`,  or `spatium`.  Cells that have role `filum` should also have an `@n` attribute identifying which filum appears in that column.  Use only values from [the list on this page](https://github.com/HCMID/vadslg298/wiki/Filum-Identifiers).
 
 
 ### Data rows
