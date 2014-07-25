@@ -27,11 +27,11 @@ Data rows fall in three categories:
 
 1. Change of Olympiad:  use `@role` = `olympiad` and `@n` = the Olympiad number in normal Arabic numerals (e.g., the row for Olympiad 1 should have `@n` attribute = `1`).
 
-2. Events such as change of rule without any numeric data:  use `@role` = `regnal` with the `@n` attribute. For the `@n` attribute, use the format OLYMPIAD_r1 if the regnal row appears immediately after an Olympiad row, and the format OLYMPIAD_PRECEDING YEAR_r1 if the regnal row appears immediately after a data row, e.g. appearing after the second year of Olympiad 2 would have the `@n` attribute `2_1_r1`
-
- - If regnal rows appear in an uninterrupted succession, the `r1` would become `r2`, `r3`, etc. for every successive row
+2. Events such as change of rule without any numeric data:  use `@role` = `regnal` with the `@n` attribute. For the `@n` attribute, use the format OLYMPIAD_r1 if the regnal row appears immediately after an Olympiad row, and the format OLYMPIAD_PRECEDING YEAR_r1 if the regnal row appears immediately after a data row, e.g. appearing after the second year of Olympiad 2 would have the `@n` attribute `2_1_r1`. If regnal rows appear in an uninterrupted succession, the `r1` would become `r2`, `r3`, etc. for every successive row
 
 3. Normal data rows:  no `@role` attribute needed;  for `@n` attribute, use the format OLYMPIAD_YEAR, e.g., year 1 of the second Olympiad would have `@n` attribute `2_1`.
+
+4. If a row contains a mix of normal data, regnal information, or olympiads, the row is given an attribute in accordance with the highest priority data present, with Olympiads being highest priority and a data row being the lowest priority.
 
 ### Identifying cells
 1. If there is no text or number in a cell, identify each individual cell with the attribute `@role`=`spatium`.
