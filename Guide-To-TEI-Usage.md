@@ -38,9 +38,7 @@ Data rows fall in three categories:
 
 2. If a change in rule occurs in the same row as a change in Olympiad, identify the row using the procedure outlined for any normal Olympiad row. However, in the individual cell where the change in rule occurs, identify that cell individually with the attribute `@role` = `regnal`.
 
-3. If there is a change in name of the group in the header in the middle of the page, denoted most often by a circular data entry identical to those in the header row, the individual cell is labeled as `@role` = `filium` with an appropriate `@n` attribute consistent with [the list on this page](https://github.com/HCMID/gen49/wiki/Filum-identifiers).
-
-4. If there is only a number in the cell, it needs no additional identification.
+4. If there is only a number or plain text in the cell, it needs no additional identification.
 
 ### Identifying Text
 
