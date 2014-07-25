@@ -44,13 +44,15 @@ Data rows fall in three categories:
 
 - When the author of the manuscript uses an abbreviation, use, first of all, the element `choice`. Within the `choice` brackets, add the elements `abbr` and `expan`. Within the `abbr` element, type the observed abbreviated form. Within the `expan` element type the inferred unabbreviated form. 
 e.g. `<choice>``<abbr>`hr`</abbr>``<expan>`habetur `</expan>` `</choice>`
-    -Ligatures do not need any special editing, simply edit ligatures as if they were spelled out normally. For a list of approved verifiable ligatures go [here.]() 
+    -Ligatures do not need any special editing, simply edit ligatures as if they were spelled out normally. For a list of approved verifiable ligatures go [here.](https://github.com/HCMID/vadslg298/wiki/Approved-Ligatures) 
 
 - If there is a name of a person, use the element `persName` to edit the text. E.g. `<persName>`Alexander`</persName>
 
 - If there is the name of a geographic location - cities, countries, rivers, mountains, hills, etc. - use the element `placeName` to edit the text. E.g. `<placeName>`athenis`</placeName>`
 
 - If an ethnic group is referred to, such as the Medes, use the element `<rs>` with the added attribute `type`=`"ethnic"` to edit the text. e.g. `<rs type="ethinc">` Medorum `</rs>`
+
+- If a personal is used in an adjectival form, e.g. *Christ*ian, *Socratic* thinker, *Arian* heresy, etc., then the nominal adjective is edited with the element `<rs>` with the attribute `type`=`person`
 
 - If the name of a person, place, or ethnic group is also abbreviated, then first use those types of tag and then put the abbreviation tag inside of the more specific ones. 
 E.g. `<placeName>``<choice>``<abbr>`Iudea`</abbr>` `<expan>`Iudeam`</expan>` `</choice>``<placeName>` 
