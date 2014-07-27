@@ -1,4 +1,4 @@
-- What is the significance behind identical or nearly identical text that repeats in two different parts of the manuscript? (Samo in 16_4, 28_1)
+- What is the significance behind identical or nearly identical text that repeats in two different parts of the manuscript? (Samo in 16_4, 28_1), (Aeschylus in 71_1, 75_4) 
 - How do the marginal notes function?
 - What do the alternate readings (introduced by al') tells us about the source material for the composition of the manuscript?
     - Instances of al' in codvad: 60_1, 78, 84_2
