@@ -6,4 +6,4 @@
 - Ascension of the Persians 52v-53r
 - Fall of the Lydians 52v-53r
 - Fall of the Egyptians 53v-54r
-- The Ptolemies begin to rule in Egypt 57v
+- The Death of Alexander and the beginning of Ptolemaic rule in Egypt 57v
