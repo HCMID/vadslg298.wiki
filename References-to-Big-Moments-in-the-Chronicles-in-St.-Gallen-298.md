@@ -1,4 +1,4 @@
-For a comparable list in the Geneva 49, go [here]
+For a comparable list in the Geneva 49, go [here](https://github.com/HCMID/gen49/wiki/References-to-Big-Moments-in-the-Chronicles-in-gen49)
 
 - Establishment of 1st Olympiad 43v-44r
 - Romulus becomes 1st king of Rome 44v-45r
