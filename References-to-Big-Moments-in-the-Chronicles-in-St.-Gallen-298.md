@@ -1,3 +1,5 @@
+For a comparable list in the Geneva 49, go [here]
+
 - Establishment of 1st Olympiad 43v-44r
 - Romulus becomes 1st king of Rome 44v-45r
 - First Exile of the Jews 44v-45r
