@@ -2,6 +2,6 @@
 - How do the marginal notes function?
 - What do the alternate readings (introduced by al') tells us about the source material for the composition of the manuscript?
     - Instances of al' in codvad: 
-     - 60_1
-     - 78
-     - 84_2
+     - 60_1 on 52v (corresponds to Geneva 60_1 on 83v)
+     - 78 on 55r (corresponds to Geneva 77_4 on 87v)
+     - 84_2 on 55v (corresponds to Geneva 84_2 on 88v)
