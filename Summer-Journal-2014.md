@@ -1,5 +1,9 @@
 ##Daily Log, Most Recent Posts at Top##
 
+##July 29, 2014##
+
+- Created the poster for the summer research symposium
+
 ##July 28, 2014##
 
 - Began to conduct preliminary comparative research on the Gen49 and Vadslg298. 
