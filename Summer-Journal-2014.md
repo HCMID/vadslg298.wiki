@@ -1,5 +1,13 @@
 ##Daily Log, Most Recent Posts at Top##
 
+##July 28, 2014##
+
+- Began to conduct preliminary comparative research on the Gen49 and Vadslg298. 
+ - Particularly, the big moments were analyzed in both manuscripts and compared
+ - All uses of aliter were documented and analyzed
+
+- aliter's re-edited to follow the TEI &lt;note> format
+
 ##July 25, 2014
 
 - Edited 57r and 57v, thus completing the main text editing for the Summer 2014 term
