@@ -1,5 +1,9 @@
 ##Daily Log, Most Recent Posts at Top##
 
+##Jul 30, 2014##
+
+- Edited 58r
+
 ##July 29, 2014##
 
 - Created the poster for the summer research symposium
