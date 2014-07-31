@@ -1,6 +1,12 @@
 ##Daily Log, Most Recent Posts at Top##
 
-##Jul 30, 2014##
+##July 31, 2014
+
+- Edited 58v 
+
+-Met to discuss Distant Reading
+
+##July 30, 2014##
 
 - Edited 58r
 
