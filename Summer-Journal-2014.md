@@ -4,7 +4,7 @@
 
 - Edited 58v 
 
--Met to discuss Distant Reading
+- Met to discuss Distant Reading
 
 ##July 30, 2014##
 
