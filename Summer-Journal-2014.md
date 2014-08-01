@@ -1,5 +1,11 @@
 ##Daily Log, Most Recent Posts at Top##
 
+##August 1, 2014##
+
+- Edited 59r
+
+- END OF THE SUMMER TERM
+
 ##July 31, 2014
 
 - Edited 58v 
