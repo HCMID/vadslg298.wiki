@@ -1,5 +1,5 @@
 - ae
 - us
 - pp
-- 155_1 on 61r: Began ligatures for orum, us (both nom. sg. and as part of dat/abl pl), pri, quod, per, ur
+- 155_1 on 61r: Began ligatures for orum, us (both nom. sg. and as part of dat/abl pl), pri, quod, per, ur, er, m (when symbol that resembles a 3 as seen in 156_2 in pontificatum)
     - not ligatures: Supralinear i, macron symbol meaning some variation of m or n
