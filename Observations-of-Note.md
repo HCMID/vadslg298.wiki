@@ -1,1 +1,2 @@
 - 155_3_r1 on 61r: Carrot denoting insertion of supralinear text
+- in many place, but specifically in 158_1 the scribe only selectively dots his "i" which could suggest that someone was making a second pass on the text
